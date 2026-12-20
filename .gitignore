@@ -1,0 +1,48 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# Maven wrapper 之外的本地构建缓存
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.settings/
+.classpath
+.project
+.factorypath
+
+# 本地运行数据 / 中间件数据卷
+data/
+logs/
+docker-data/
+
+# 环境变量与密钥（禁止提交任何账号、密码、Token）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.yml
+application-local.properties
+
+# 压测产物
+results/
+*.csv.out
+
+# 操作系统
+Thumbs.db
+Desktop.ini
+.DS_Store
